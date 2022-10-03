@@ -10,4 +10,4 @@
 * **[AMPTR shield](https://github.com/JSC-electronics/AMPTR)**
 
 ## Examples
-* **[Dvoukanálové ovládání DC motoru s koncovými spínači](locale/cs-CZ/Two-channel-DC-motor-control-with-limit-switches-cs-CZ.md)**
+* **[Dvoukanálové ovládání DC motoru s koncovými spínači](locale/cs-CZ/Two-channel-DC-motor-control-with-limit-switches-cs-CZ)**

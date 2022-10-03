@@ -6,8 +6,8 @@
 * **[Domovská stránka GH](https://github.com/JSC-electronics/AMPTR)**
 * **[Domovská stránka Wiki](https://github.com/JSC-electronics/AMPTR/wiki)**
 
-## HW description
+## Popis HW
 * **[AMPTR shield](https://github.com/JSC-electronics/AMPTR)**
 
-## Examples
+## Příklady
 * **[Dvoukanálové ovládání DC motoru s koncovými spínači](Two-channel-DC-motor-control-with-limit-switches-cs-CZ)**
